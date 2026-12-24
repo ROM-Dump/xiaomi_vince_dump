@@ -1,0 +1,20 @@
+## vince-user 8.1.0 OPM1.171019.019 V10.0.4.0.OEGMIFH release-keys
+- Manufacturer: xiaomi
+- Platform: msm8953
+- Codename: vince
+- Brand: Xiaomi
+- Flavor: lineage_vince-eng
+- Release Version: 10
+- Kernel Version: 3.18.71
+- Id: QQ1B.200205.002
+- Incremental: eng.4PERTU.20200227.045911
+- Tags: test-keys
+- CPU Abilist: arm64-v8a,armeabi-v7a,armeabi
+- A/B Device: false
+- Treble Device: true
+- Locale: en-US
+- Screen Density: 420
+- Fingerprint: xiaomi/vince/vince:8.1.0/OPM1.171019.019/V10.0.4.0.OEGMIFH:user/release-keys
+- OTA version: 
+- Branch: vince-user-8.1.0-OPM1.171019.019-V10.0.4.0.OEGMIFH-release-keys
+- Repo: xiaomi_vince_dump
