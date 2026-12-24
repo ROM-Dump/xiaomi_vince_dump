@@ -1,0 +1,19 @@
+# Wi-Fi
+ro.wifi.channels=
+
+# Miscellaneous
+dalvik.vm.image-dex2oat-filter=verify-at-runtime
+dalvik.vm.lockprof.threshold=500
+net.bt.name=Android
+persist.debug.dalvik.vm.core_platform_api_policy=just-warn
+ro.kernel.android.checkjni=1
+ro.lineage.build.version=17.1
+ro.lineage.build.version.plat.rev=0
+ro.lineage.build.version.plat.sdk=9
+ro.lineage.device=vince
+ro.lineage.display.version=17.1-20200227-UNOFFICIAL-vince
+ro.lineage.releasetype=UNOFFICIAL
+ro.lineage.version=17.1-20200227-UNOFFICIAL-vince
+ro.lineagelegal.url=https://lineageos.org/legal
+ro.modversion=17.1-20200227-UNOFFICIAL-vince
+
