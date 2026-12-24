@@ -1,0 +1,13 @@
+kernel: kernel
+dtb: dtb/01_dtbdump_Qualcomm_Technologies,_Inc._E7_QRD_SKU3.dtb
+ramdisk: ramdisk/
+header version: 0
+os_version: 10.0.0
+os_patch_level: 2020-02
+pagesize: 2048
+base: 0x80000000
+kernel_offset: 0x00008000
+ramdisk_offset: 0x01000000
+tags_offset: 0x00000100
+board: ''
+cmdline: 'androidboot.hardware=qcom msm_rtb.filter=0x237 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 androidboot.bootdevice=7824900.sdhci earlycon=msm_hsl_uart,0x78af000 buildvariant=eng'
